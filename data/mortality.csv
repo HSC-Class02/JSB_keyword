@@ -1,6 +1,6 @@
 year,deaths,mortality_rate,rate_type,sex,data_status,source,source_url
-2021,,,,남녀전체,미확인,연도별 대장암 사망자수 원자료 추가 확인 필요,https://kosis.kr/
-2022,,,,남녀전체,미확인,연도별 대장암 사망자수 원자료 추가 확인 필요,https://kosis.kr/
+2021,8984,17.5,조사망률,남녀전체,공표,통계청 2021년 사망원인통계 결과(대장암 C18-C21),https://kostat.go.kr/boardDownload.es?bid=218&list_no=420715&seq=6
+2022,9164,17.9,조사망률,남녀전체,공표,통계청 2022년 사망원인통계 결과(대장암 C18-C21),https://kostat.go.kr/boardDownload.es?bid=218&list_no=427216&seq=6
 2023,9254,15.9,연령표준화 사망률(2020년 표준인구),남녀전체,공표,국립암센터 암통계(2023년 기준),https://edu.cancer.go.kr/download.do?uuid=16dffe25-7452-46d3-91eb-4c3b0ca8c545.pdf
 2024,9683,19.0,조사망률,남녀전체,공표,국가암정보센터 2024년 주요암 사망분율 및 질병관리청 자료,https://www.cancer.go.kr/lay1/S1T641C646/contents.do
 2025,9752,19.1,조사망률,남녀전체,공표,국가암정보센터 2025년 주요암 사망분율,https://www.cancer.go.kr/lay1/S1T639C646/contents.do
