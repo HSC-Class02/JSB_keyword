@@ -1,5 +1,10 @@
 # 대한민국 대장암 통계 분석 (2021–2026)
 
+## 바로가기
+
+- **[대장암 통계 대시보드 열기](https://colorectal-cancer-dashboard.vercel.app)**
+- [GitHub 저장소](https://github.com/HSC-Class02/JSB_keyword)
+
 국가암정보센터와 중앙암등록본부의 공식 공개자료를 중심으로 대장암 발생, 5년 상대생존율, 병기별 생존율, 사망 통계를 정리하고 시각화하는 프로젝트입니다.
 
 ## 핵심 데이터 현황
@@ -81,17 +86,29 @@ pip install -r requirements.txt
 streamlit run dashboard.py
 ```
 
-## 웹 대시보드 배포(Render)
+## 웹 대시보드 (Vercel)
 
-저장소에는 Render Blueprint 설정(`render.yaml`)이 포함되어 있습니다.
+배포된 대시보드는 아래 주소에서 확인할 수 있습니다.
 
-1. Render 계정에 로그인하고 GitHub 계정을 연결합니다.
-2. [Render 대시보드](https://dashboard.render.com/)에서 **New + → Blueprint**를 선택합니다.
-3. `HSC-Class02/JSB_keyword` 저장소를 선택하고 `render.yaml` 설정을 확인합니다.
-4. **Apply**를 눌러 배포합니다.
-5. 배포가 완료되면 Render가 발급한 `onrender.com` 주소에서 대시보드를 확인합니다.
+- **[대한민국 대장암 통계 대시보드](https://colorectal-cancer-dashboard.vercel.app)**
+- 배포 플랫폼: Vercel
+- GitHub 저장소: [HSC-Class02/JSB_keyword](https://github.com/HSC-Class02/JSB_keyword)
 
-배포 서비스는 GitHub `main` 브랜치 변경 시 자동 재배포되도록 설정되어 있습니다. 무료 인스턴스는 일정 시간 요청이 없으면 일시 중지될 수 있으며, 다시 접속할 때 시작 시간이 걸릴 수 있습니다.
+대시보드 소스 코드는 이 저장소의 `app/`, `package.json`, `next.config.mjs` 등에 있으며, GitHub `main` 브랜치에 변경사항을 반영하면 Vercel이 자동으로 재배포합니다.
+
+## 로컬 실행
+
+```bash
+npm install
+npm run dev
+```
+
+기존 Streamlit 분석 앱은 다음 명령으로 별도로 실행할 수 있습니다.
+
+```bash
+pip install -r requirements.txt
+streamlit run dashboard.py
+```
 
 ## 공식 출처
 
