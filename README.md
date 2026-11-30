@@ -74,12 +74,24 @@ JSB_keyword/
         └── update.yml
 ```
 
-## 실행
+## 로컬 실행
 
 ```bash
 pip install -r requirements.txt
 streamlit run dashboard.py
 ```
+
+## 웹 대시보드 배포(Render)
+
+저장소에는 Render Blueprint 설정(`render.yaml`)이 포함되어 있습니다.
+
+1. Render 계정에 로그인하고 GitHub 계정을 연결합니다.
+2. [Render 대시보드](https://dashboard.render.com/)에서 **New + → Blueprint**를 선택합니다.
+3. `HSC-Class02/JSB_keyword` 저장소를 선택하고 `render.yaml` 설정을 확인합니다.
+4. **Apply**를 눌러 배포합니다.
+5. 배포가 완료되면 Render가 발급한 `onrender.com` 주소에서 대시보드를 확인합니다.
+
+배포 서비스는 GitHub `main` 브랜치 변경 시 자동 재배포되도록 설정되어 있습니다. 무료 인스턴스는 일정 시간 요청이 없으면 일시 중지될 수 있으며, 다시 접속할 때 시작 시간이 걸릴 수 있습니다.
 
 ## 공식 출처
 
