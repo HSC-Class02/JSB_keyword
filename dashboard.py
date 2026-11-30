@@ -62,7 +62,7 @@ with tabs[2]:
         if not valid.empty:
             st.plotly_chart(px.bar(valid, x="year", y="deaths", text="deaths", title="대장암 사망자 수"), use_container_width=True)
         st.dataframe(mort, use_container_width=True)
-        st.warning("2023년은 연령표준화 사망률, 2024년은 조사망률입니다. 사망률 산출방식이 달라 동일 시계열로 직접 비교할 수 없습니다.")
+        st.warning("2023년은 연령표준화 사망률, 2024·2025년은 조사망률입니다. 사망률 산출방식이 달라 동일 시계열로 직접 비교할 수 없습니다.")
     else:
         st.info("사망 자료가 없습니다.")
 
